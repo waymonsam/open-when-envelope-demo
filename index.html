@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open-When Envelope Demo</title>
+<meta name="description" content="A keyboard-friendly demonstration of three open-when envelopes built with native HTML details elements.">
+<style>
+:root{color-scheme:light;--ink:#272738;--paper:#fffdf7;--accent:#842a47;--bg:#f6ebec;--line:#e7d1d8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.06rem/1.62 system-ui,sans-serif}
+main{max-width:48rem;margin:0 auto;padding:4.5rem 1.25rem 3rem}
+h1,h2{font-family:Georgia,serif;line-height:1.12;text-wrap:balance}
+h1{color:var(--accent);font-size:clamp(2.35rem,7vw,4rem);margin:.1rem 0 1rem}
+h2{font-size:1.72rem;margin:2.1rem 0 .7rem}
+.intro{max-width:38rem;font-size:1.17rem;margin-bottom:2rem}
+a{color:var(--accent);text-underline-offset:.2em}
+.sheet,details,.note{border:1px solid var(--line);border-radius:1rem;background:var(--paper);padding:1.05rem 1.25rem}
+details{margin:.8rem 0}
+summary{font-weight:650;cursor:pointer}
+summary:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+details p,blockquote{margin:.6rem 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.8rem}
+.label{border:1px dashed var(--accent);border-radius:.4rem;padding:.85rem;font-family:Georgia,serif;text-align:center}
+footer{border-top:1px solid var(--line);padding-top:1rem;margin-top:2.4rem}
+@media print{body{background:white}main{padding:0}footer{display:none}.sheet,.note{background:white}article{break-inside:avoid}}
+</style>
+</head>
+<body><main><h1>Open-when envelope demo</h1>
+<p class="intro">Try a set of digital envelopes in your browser. These are sample notes for a friend living far away. Choose the label that fits your day.</p>
+<section aria-label="Example envelopes">
+<details><summary>Open when your new place feels quiet</summary><p>Put on the song we listened to while packing. I’m making tea, and you can send me the first thing you see from your window if you feel like it.</p></details>
+<details><summary>Open when you need a laugh</summary><p>Remember the time we carried a bookshelf up the wrong staircase? I still think the neighbors believed we were moving in. At least one of us owes that building an apology.</p></details>
+<details><summary>Open when you have news that can’t wait</summary><p>I’d love the unedited version. Send a voice note if you don’t feel like typing. I’ll listen as soon as I’m free.</p></details>
+</section>
+<h2>How the demo works</h2>
+<p>Each envelope uses HTML’s <code>details</code> element. Its <code>summary</code> holds the label and a paragraph holds the note. The browser handles opening, closing, and the keyboard interaction. You can use Tab to focus a label and Enter or Space to open it.</p>
+<p class="note">Anyone who visits this public example can read all the notes, including in the page source. Use fictional text if you make your own public demo.</p>
+<footer>Want to send your own set? Use <a href="https://openmewhen.app/" rel="noopener">OpenMeWhen</a> to write up to six letters for free and share them together in one link.</footer></main></body>
+</html>
